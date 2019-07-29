@@ -10,4 +10,4 @@ Welcome to the elasticBeanStalk-CICDPipeline wiki!
 	AWS S3
 3.Add Build Stage
 
-4.Add Deploy Stage![](C:\Users\rmaheswaran\Pictures\codepipeline_architecture.png)
+4.Add Deploy Stage!
